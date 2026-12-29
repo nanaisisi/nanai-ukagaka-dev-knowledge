@@ -37,6 +37,7 @@ For general Ukagaka primary specifications, resource catalogs (`UKG-01`–`UKG-0
 | [Ukagaka Baseware Expansion Plan](wiki/synthesis/ukagaka-baseware-expansion-plan.md) | `synthesis/planning` | 主力 `nam` ＋組み込み厳密 C（`nanai-qtgaka`）＋Android Web ラッパー（`Engawa` / `Ikagaka`）の 4 ライン拡張・比較計画。 |
 | [nanai-qtgaka Phase 0 Strict-C Design](wiki/synthesis/nanai-qtgaka-phase0-design.md) | `synthesis/design` | 車両・航空機級 QM/DAL-E 非干渉境界、MISRA C / Power of 10 規約、C11 ABI ヘッダ骨格、極薄 Qt 6 アダプタ設計。 |
 | [Android Web-Wrapper Baseware Phase 0 Design](wiki/synthesis/nanai-android-web-wrappers-phase0-design.md) | `synthesis/design` | `Engawa` / `Ikagaka` 上流ライセンス監査、最小 Kotlin 透過 WebView オーバーレイ外殻（`WebViewAssetLoader` / SAF / タッチ貫通）設計と APK 実測。 |
+| [mock_nanai Remake Concept](wiki/synthesis/mock-nanai-remake-concept.md) | `synthesis/design` | 淡々・脱力トーン、非人型テストロボ採用の成り行き、開発バグ実録、4 軸構造トークを備えた `mock_nanai` リメイク構想（`draft`）。 |
 
 ---
 
